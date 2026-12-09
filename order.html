@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Заказ</title><link rel="stylesheet" href="css/style.css"></head><body><div class="wrap" id="content" style="min-height:70vh"><h1 style="color:#d63f78">Оформить заказ</h1><div class="sec"><form method="post" action="https://httpbin.org/post">
+<label>Ваше имя<input type="text" name="customer_name" required placeholder="Анна"></label>
+<label>Адрес доставки<input type="text" name="delivery_address" required placeholder="ул. Невская, 1"></label>
+<label>Букет<select name="bouquet_name" id="bouquet"></select></label>
+<label>Количество букетов<input type="number" name="bouquet_count" value="1" min="1" max="20" required></label>
+<div>Способ получения<div class="radios"><label style="flex-direction:row"><input type="radio" name="delivery_type" value="courier" checked> Курьер</label><label style="flex-direction:row"><input type="radio" name="delivery_type" value="pickup"> Самовывоз</label></div></div>
+<button class="btn" type="submit">Отправить заказ</button></form></div></div><script src="data/flowers.js"></script><script src="data/author.js"></script><script src="js/main.js"></script></body></html>

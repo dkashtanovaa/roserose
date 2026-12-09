@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff5f8;color:#4a2a36;line-height:1.5}
+a{color:#d63f78}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:#f9b8cf;padding:10px 20px;position:sticky;top:0;z-index:5}
+.logo{font-weight:bold;font-size:20px;margin-right:auto;color:#fff;text-decoration:none}
+.nav a.lnk{color:#4a2a36;text-decoration:none;padding:6px 14px;border-radius:20px}
+.nav a.lnk:hover{background:#fde0ea}
+.nav a.active{background:#d63f78;color:#fff}
+.wrap{max-width:1000px;margin:0 auto;padding:20px}
+.hero{text-align:center;padding:50px 20px;background:#fde0ea;border-radius:16px;margin-bottom:20px}
+.hero h1{font-size:clamp(26px,5vw,42px);margin:0 0 10px;color:#d63f78}
+.btn{display:inline-block;background:#d63f78;color:#fff;border:0;padding:10px 24px;border-radius:24px;text-decoration:none;font-size:16px;cursor:pointer}
+.btn:hover{background:#b82f62}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}
+.tabs a{background:#fff;border:1px solid #f9b8cf;padding:6px 14px;border-radius:20px;text-decoration:none}
+.tabs a:hover{background:#fde0ea}
+.sec{background:#fff;border-radius:16px;padding:20px;margin-bottom:20px;scroll-margin-top:70px}
+h2{color:#d63f78;margin-top:0}
+.grid{display:flex;flex-wrap:wrap;gap:16px}
+.card{flex:1 1 220px;max-width:100%;background:#fff;border:1px solid #f9b8cf;border-radius:16px;padding:16px;text-align:center}
+.card .ico{font-size:56px;background:#fde0ea;border-radius:50%;width:100px;height:100px;line-height:100px;margin:0 auto 10px}
+.price{color:#d63f78;font-weight:bold;font-size:18px}
+.person{flex:1 1 280px;display:flex;gap:14px;align-items:center;background:#fff5f8;border-radius:16px;padding:14px}
+.photo{flex:none;width:90px;height:90px;border-radius:50%;background:#f9b8cf center/cover;color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center}
+form{display:flex;flex-direction:column;gap:14px;max-width:480px}
+label{display:flex;flex-direction:column;gap:4px}
+input[type=text],input[type=number],select{padding:10px;border:1px solid #f9b8cf;border-radius:10px;font-size:16px}
+.radios{display:flex;flex-wrap:wrap;gap:14px}
+.foot{text-align:center;padding:20px;color:#a0607a}
+@media(max-width:600px){.nav{padding:8px 10px}.logo{width:100%;text-align:center}.nav a.lnk{padding:5px 10px;font-size:14px}.wrap{padding:12px}}
